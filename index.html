@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Smart Money Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Smart Money Planner</h1>
+
+<button onclick="toggleTheme()" class="theme-btn">
+Toggle Dark / Light
+</button>
+
+</header>
+
+<div class="container">
+
+<h2>Enter Monthly Income</h2>
+
+<input type="number" id="income" placeholder="Income">
+
+<h2>Expenses</h2>
+
+<div class="grid">
+
+<input type="number" id="rent" placeholder="Rent">
+<input type="number" id="grocery" placeholder="Grocery">
+<input type="number" id="transport" placeholder="Transport">
+<input type="number" id="bills" placeholder="Bills">
+<input type="number" id="shopping" placeholder="Shopping">
+<input type="number" id="entertainment" placeholder="Entertainment">
+<input type="number" id="education" placeholder="Education">
+<input type="number" id="others" placeholder="Other">
+
+</div>
+
+<div class="buttons">
+
+<button onclick="calculate()">Calculate</button>
+<button onclick="saveRecord()">Save Record</button>
+<button onclick="clearHistory()">Clear History</button>
+
+</div>
+
+<div class="results">
+
+<h3>Total Expenses : ₹ <span id="expense">0</span></h3>
+
+<h3>Savings : ₹ <span id="saving">0</span></h3>
+
+<div class="progress">
+
+<div id="bar"></div>
+
+</div>
+
+<p id="suggestion"></p>
+
+</div>
+
+<h2>History</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Income</th>
+<th>Expense</th>
+<th>Savings</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
